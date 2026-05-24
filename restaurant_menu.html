@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Starlight Kitchen</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img
+        id="header-img"
+        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=240&h=240&fit=crop"
+        alt="Starlight Kitchen dining room"
+      >
+      <h1>Starlight Kitchen</h1>
+      <p class="about">
+        A cozy fictional bistro where every dish is inspired by the night sky.
+        Fresh ingredients, bold flavors, and a warm welcome await you.
+      </p>
+      <nav class="links" aria-label="Page sections">
+        <h2><a class="link-button" href="#menu">#menu</a></h2>
+        <h2><a class="link-button" href="#order-form">#order-form</a></h2>
+      </nav>
+    </header>
+
+    <main>
+      <section id="menu">
+        <h2>Menu</h2>
+
+        <article>
+          <img
+            src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=240&h=240&fit=crop"
+            alt="Cosmic Margherita Pizza"
+          >
+          <h3>Cosmic Margherita Pizza</h3>
+          <p>
+            Wood-fired crust topped with San Marzano tomato sauce, fresh mozzarella,
+            and basil picked at twilight.
+            <em>Price: $14.99</em>
+          </p>
+        </article>
+
+        <article>
+          <img
+            src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=240&h=240&fit=crop"
+            alt="Nebula Pasta Primavera"
+          >
+          <h3>Nebula Pasta Primavera</h3>
+          <p>
+            Hand-rolled linguine tossed with seasonal vegetables in a light garlic
+            and olive oil sauce.
+            <em>Price: $12.49</em>
+          </p>
+        </article>
+
+        <article>
+          <img
+            src="https://images.unsplash.com/photo-1568901346635-4c5d0fbad58b?w=240&h=240&fit=crop"
+            alt="Meteor Burger"
+          >
+          <h3>Meteor Burger</h3>
+          <p>
+            A flame-grilled beef patty with aged cheddar, caramelized onions, and
+            our signature comet sauce on a brioche bun.
+            <em>Price: $13.99</em>
+          </p>
+        </article>
+      </section>
+
+      <section id="order-form">
+        <h2>Place Your Order</h2>
+
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Menu quantities</legend>
+
+            <label for="pizza-qty">Cosmic Margherita Pizza</label>
+            <input
+              type="number"
+              id="pizza-qty"
+              name="pizza_qty"
+              min="0"
+              value="0"
+              required
+            >
+
+            <label for="pasta-qty">Nebula Pasta Primavera</label>
+            <input
+              type="number"
+              id="pasta-qty"
+              name="pasta_qty"
+              min="0"
+              value="0"
+              required
+            >
+
+            <label for="burger-qty">Meteor Burger</label>
+            <input
+              type="number"
+              id="burger-qty"
+              name="burger_qty"
+              min="0"
+              value="0"
+              required
+            >
+          </fieldset>
+
+          <fieldset>
+            <legend>Sides (choose any)</legend>
+
+            <label for="side-fries">
+              <input type="checkbox" id="side-fries" name="sides" value="fries">
+              Stardust Fries (+$3.49)
+            </label>
+
+            <label for="side-salad">
+              <input type="checkbox" id="side-salad" name="sides" value="salad">
+              Orbit Garden Salad (+$4.29)
+            </label>
+
+            <label for="side-bread">
+              <input type="checkbox" id="side-bread" name="sides" value="bread">
+              Moonlight Garlic Bread (+$2.99)
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Drink size</legend>
+
+            <label for="drink-small">
+              <input type="radio" id="drink-small" name="drink_size" value="small" checked>
+              Small
+            </label>
+
+            <label for="drink-medium">
+              <input type="radio" id="drink-medium" name="drink_size" value="medium">
+              Medium (+$0.75)
+            </label>
+
+            <label for="drink-large">
+              <input type="radio" id="drink-large" name="drink_size" value="large">
+              Large (+$1.50)
+            </label>
+          </fieldset>
+
+          <label for="burger-requests">Meteor Burger special requests</label>
+          <textarea
+            id="burger-requests"
+            name="burger_requests"
+            rows="4"
+            placeholder="No onions, extra sauce, gluten-free bun, etc."
+          ></textarea>
+
+          <label for="order-notes">Additional order notes</label>
+          <textarea
+            id="order-notes"
+            name="order_notes"
+            rows="3"
+            placeholder="Delivery instructions or allergies"
+          ></textarea>
+
+          <label for="checkout-submit">Ready to pay?</label>
+          <input type="submit" id="checkout-submit" value="Go To Checkout">
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made with love by Mannan</p>
+    </footer>
+  </div>
+</body>
+</html>
